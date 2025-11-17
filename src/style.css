@@ -1,0 +1,8 @@
+@import "tailwindcss/theme" layer(theme);
+@import "tailwindcss/preflight" layer(base);
+@import "tailwindcss/utilities" layer(utilities);
+
+/* Optional: Custom theme variables for Tailwind v4 */
+@theme {
+  /* Add any custom theme values here if needed */
+}
